@@ -16,6 +16,7 @@ Machine Learning Engineer with 4+ years of building and shipping AI: LLM agents 
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| [Flight delay pipeline](https://github.com/Jewaira/flight-delay-pipeline) | End-to-end pipeline: Airflow loads monthly US flight data into PostgreSQL, dbt builds tested SQL models, LightGBM predicts late flights, Streamlit dashboard. | Airflow, dbt, PostgreSQL, SQL, LightGBM, Docker |
 | [RAGVault](https://github.com/Jewaira/RAGVault) | Chat with your PDFs. Answers cite their page, and each session is scoped to one document. | FastAPI, LangChain, Bedrock, Chroma, PostgreSQL |
 | [Freight rate forecasting](https://github.com/Jewaira/freight-rate-forecasting) | 1.98% MAPE against a 3.68% baseline, with time-based validation and label-noise detection. | LightGBM, pandas |
 | [AI video generator](https://github.com/Jewaira/AI-Driven-Video-Generation) | Turns one topic into a narrated, illustrated explainer video, with quality checks at each step. | LangGraph, OpenAI, MoviePy |
@@ -24,4 +25,4 @@ Machine Learning Engineer with 4+ years of building and shipping AI: LLM agents 
 
 ## Tools I use most
 
-Python · PyTorch · LangGraph · LangChain · FastAPI · AWS (Bedrock, S3, ECS, SQS) · Docker · pytest · YOLO · OpenCV · scikit-learn · LightGBM
+Python · SQL · PostgreSQL · dbt · Airflow · PyTorch · LangGraph · LangChain · FastAPI · AWS (Bedrock, S3, ECS, SQS) · Docker · pytest · YOLO · OpenCV · scikit-learn · LightGBM
